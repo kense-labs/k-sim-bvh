@@ -1,6 +1,6 @@
 # k-sim-bvh
 
-K1505 · 包围体层级 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1505 · 包围体层级 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 纯 K 包围体层级树(BVH)结构规划器，由图元数计算精确满二叉树节点数(2N-1)与树高上界，并合并根包围盒。
 
@@ -11,7 +11,7 @@ K1505 · 包围体层级 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import sim_bvh;`：
 
 ```sh
-k add kense-labs/k-sim-bvh --version "^0.1.0"
+k add kense-labs/k-sim-bvh --version "^0.1.1"
 k lock
 k audit
 ```
