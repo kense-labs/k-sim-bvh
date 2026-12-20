@@ -1,0 +1,8 @@
+{
+  "scope": "纯 K 包围体层级树(BVH)结构规划器，由图元数计算精确满二叉树节点数(2N-1)与树高上界，并合并根包围盒。",
+  "domain": "图元数(0..17)与最大叶容量共 24 组 BVH 构建验证。",
+  "mutant": [
+    "    if req.primitive_count <= 0 || req.primitive_count > 1024 {",
+    "    if req.primitive_count < 0 || req.primitive_count > 1024 {"
+  ]
+}
