@@ -1,4 +1,4 @@
-namespace core;
+namespace sim_bvh_core;
 
 import std;
 

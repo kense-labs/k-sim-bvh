@@ -1,7 +1,7 @@
 namespace sim_bvh;
 
 import std;
-import .internal.core;
+import .internal.sim_bvh_core;
 
 struct BvhSpec {
     primitive_count: i64 = 8,
@@ -36,6 +36,6 @@ fn build_tree(req: BvhSpec&) -> BvhStats {
         rc:          0,
         leaf_count:  leaves,
         total_nodes: 2 * leaves - 1,
-        depth:       core::ceil_log2(leaves),
+        depth:       sim_bvh_core::ceil_log2(leaves),
     };
 }
