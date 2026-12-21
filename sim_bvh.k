@@ -16,14 +16,14 @@ struct BvhStats {
     depth:       i64  = 0,
 }
 
-fn bvh_diagnostic(rc: i64) -> const u8[:] {
+inline fn bvh_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_primitive_count"; }
     if rc == 2 { return "invalid_max_leaf_size"; }
     return "unknown_error";
 }
 
-fn build_tree(req: BvhSpec&) -> BvhStats {
+inline fn build_tree(req: BvhSpec&) -> BvhStats {
     if req.primitive_count <= 0 || req.primitive_count > 1024 {
         return BvhStats { ok: false, rc: 1, .. };
     }
